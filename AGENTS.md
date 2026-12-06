@@ -1,6 +1,6 @@
 @PROJECT_INDEX.json
 
-# CLAUDE.md — full-self-coding (FSC)
+# AGENTS.md — full-self-coding (FSC)
 
 ## 项目概述
 FSC 核心引擎: 把代码任务拆解成原子级子任务，分发给多个 Agent 并行执行 (mock agent 实测 1000 个独立任务可跑完, 见 docs/reports/scale-bench.md; 真实 agent 的内存/限流/费用未测; 默认并发 5, 合并串行)。
