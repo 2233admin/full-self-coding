@@ -76,7 +76,7 @@ Usage
             errors.append("Heading mismatch")
         return errors
 
-    original = open("CLAUDE.md").read()
+    original = open("AGENTS.md").read()
     initial_output = my_llm(f"Compress this: {original}")
     errors = my_validator(original, initial_output)
 
